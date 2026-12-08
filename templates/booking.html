@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Booking Survey</title>
+<style>body{font-family:Arial;text-align:center;background:#F5F5F5} input{padding:12px;margin:5px;width:280px;border-radius:8px;border:1px solid #ccc} button{background:#FF9800;color:white;padding:12px 25px;border:none;border-radius:10px}</style>
+</head>
+<body>
+<h1>Booking Survey: {{ k.nama }}</h1>
+<p>Rp {{ k.harga }} / bulan - {{ k.lokasi }}</p>
+<form method="POST">
+<input name="nama" placeholder="Nama Kamu" required><br>
+<input name="wa" placeholder="No. WhatsApp" required><br>
+<input type="date" name="tanggal" required><br>
+<button type="submit">KIRIM BOOKING SURVEY</button>
+</form>
+</body>
+</html>
