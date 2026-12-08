@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>Detail Kost</title>
+<style>body{font-family:Arial;text-align:center;background:#F5F5F5} .box{background:white;padding:30px;margin:30px;border-radius:15px;display:inline-block} a{background:#0D47A1;color:white;padding:12px 25px;text-decoration:none;border-radius:10px}</style>
+</head>
+<body>
+<div class="box">
+<h1>{{ k.nama }}</h1>
+<p>📍 {{ k.lokasi }}</p>
+<h2>Rp {{ k.harga }} / bulan</h2>
+<p>Fasilitas: {{ k.fasilitas }}</p>
+<p>Sisa: {{ k.sisa }}</p>
+<a href="/booking/{{ k.id }}">BOOKING SURVEY GRATIS</a><br><br>
+<a href="/">Kembali</a>
+</div>
+</body>
+</html>
