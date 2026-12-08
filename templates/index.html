@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head><title>KOST ANAK - Medan</title>
+<style>
+body{font-family:Arial;background:#F5F5F5;margin:0;text-align:center}
+.header{background:#0D47A1;color:white;padding:30px}
+.card{background:white;padding:15px;margin:10px;border-radius:15px;display:inline-block;width:260px;text-align:left;box-shadow:0 2px 8px #ccc}
+.harga{color:#0D47A1;font-weight:bold;font-size:20px}
+a{background:#FF9800;color:white;padding:10px 20px;text-decoration:none;border-radius:10px;display:inline-block;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="header">
+<h1>KOST ANAK</h1>
+<p>Cari Kost Anak Rantau di Medan - Dekat USU, Harga Mahasiswa</p>
+</div>
+<h2>Daftar Kost</h2>
+{% for k in kosts %}
+<div class="card">
+<h3>{{ k.nama }}</h3>
+<p>📍 {{ k.lokasi }}</p>
+<p class="harga">Rp {{ k.harga }} / bulan</p>
+<p>🛏️ {{ k.fasilitas }}</p>
+<p>✅ Sisa: {{ k.sisa }}</p>
+<a href="/kost/{{ k.id }}">Lihat Detail</a>
+</div>
+{% endfor %}
+<p><a href="/admin">Lihat Admin</a></p>
+</body>
+</html>
