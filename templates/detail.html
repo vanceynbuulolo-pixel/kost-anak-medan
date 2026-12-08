@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>Detail Kost</title>
+<style>body{font-family:Arial;background:#F5F5F5;padding:20px}</style>
+</head>
+<body>
+<h1>{{ kost.nama }}</h1>
+<p>Harga: {{ kost.harga }} / bulan</p>
+<p>Lokasi: {{ kost.lokasi }}</p>
+<p>Fasilitas: {{ kost.fasilitas }}</p>
+<p><a href="/booking/{{ kost.id }}">Booking Survey</a></p>
+<p><a href="/">Kembali</a></p>
+</body>
+</html>
